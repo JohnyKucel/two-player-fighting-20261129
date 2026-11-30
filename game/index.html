@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Market Duel — Sari vs Bimo</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #160b2e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Arial, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #160b2e; cursor: pointer; }
+  #help { color: #cbd5e1; text-align: center; font-size: 14px; padding: 8px 12px; line-height: 1.6; }
+  #help b { color: #facc15; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>P1:</b> A/D move · W jump · S block · F jab · G kick · H sweep · T special &nbsp;|&nbsp;
+    <b>P2:</b> Arrows move/jump/block · K jab · L kick · ; sweep · ' special<br>
+    Enter starts · R rematches · C toggles CPU for P2 · M mutes · Best of 3, 60-second rounds
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
